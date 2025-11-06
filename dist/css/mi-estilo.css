@@ -1,0 +1,67 @@
+body {
+   
+    background-color: rgb(248, 174, 77);
+    background-image: url("dist/images/fondocafeclarolarge.jpg");
+}
+
+.slider-carousel{
+   background-color: rgba(0, 0, 0, 0.751);
+}
+
+.container-fluid a {
+    text-decoration: none;
+    color:black;
+    font-family: Arial, Helvetica, sans-srif;
+    font-family: bold;
+}
+
+.container-fluid a :hover  {
+    color:rgb(245, 37, 9)
+    transition: 4s ease;
+}
+.texto-slider{
+    color:black;
+    font-weight: bold; 
+    -webkit-text-stroke: 0.2px white;     
+}
+
+.h3-titutlo-white{
+    color: rgb(204, 104, 10);
+    font-weight: bold;
+    text-align: center;
+    
+}
+
+.footer{
+    margin: 0px;
+    background-color: black;
+    padding: 5px;
+    color: white;
+}
+
+.btn-whatsapp {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 30px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+  z-index: 1000;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-whatsapp img {
+  width: 35px;
+  margin-top: 5px;
+  filter: invert(1); /* si el icono es oscuro */
+}
+
+.btn-whatsapp:hover {
+  transform: scale(1.1);
+  background-color: #20ba5a;
+}

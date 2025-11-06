@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="stylesheet" href="dist/css/bootstrap.min.css">
+        <!--Para obtener las clases de mi archivo css-->
+        <link rel="stylesheet" href="dist/css/mi-estilo.css">
+     </head>
+    <body class="body">
+         
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">AROMAS A SABOR Y CAFE</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                        <div class="navbar-nav">
+                            <a class="nav-link active" aria-current="page" href="#">Nosotros</a>
+                            <a class="nav-link" href="#">Precios</a>
+                            <a class="nav-link" href="#">Recetas café</a>
+                            <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <!--Carrousel , diapositiva de imagenes-->
+            <section  id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="dist/imagenes/cafe (Small).jpg" class="rounded mx-auto d-block" alt="...">
+                        <div class="carousel-caption d-none d-md-block slider-carousel">
+                            <h5>Capuccino</h5>
+                            <p>Aprende a elaborar bebides frías y calientes con café</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="dist/imagenes/desayuno (Small).jpg" class="rounded mx-auto d-block" alt="...">
+                        <div class="carousel-caption d-none d-md-block slider-carousel">
+                            <h5>Desayunos - Lonches - Reuniones - Aperitivos</h5>
+                            <p>Aprende a combinar tus eventos en diferentes momentos del día</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="dist/imagenes/pionono (Small).jpg" class="rounded mx-auto d-block" alt="...">
+                        <div class="carousel-caption d-none d-md-block slider-carousel">
+                            <h5>Kekes - Piononos - Tortas - Sandwiches - Empanadas ....</h5>
+                            <p>Elabora tus propios acompañamientos con café</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </section>
+
+            <!--Sección para productos-->
+            <section class="container-fluid mt-3">
+                <h2 class="text-center text-white fw-bold">Café en bolsa</h2>
+                <div class="row mt-3">
+                    <div class="col-12 col-sm-6 col-lg-3 mb-2">
+                        <div class="card">
+                            <img src="dist/imagenes/cafecacao.jpg">
+                            <div class="card-body">
+                                <h5 class="card-title text-center">
+                                    Café cacao
+                                </h5>
+                                <div class="card-text">
+                                    Café gourmet peruano envasado en bolsa trilaminada con válvula de transferencia de gases y precinto de seguridad. 
+                                    Termo - Sellada: PERFIL DE TOSTADO: Balance. Aroma y Fragancia equilibrado. Un balance perfecto entre acidez y cuerpo, 
+                                    notas achocolatadas y un agradable post gusto <span class="badge bg-success">desde s/.28.00</span>
+                                </div>
+                                <div class="text-center">
+                                    <button class="btn btn-lg btn-secondary" button data-bs-toggle="modal" data-bs-target="#exampleModal"onclick="Asignar_Url_Iframe('Iframevideo1', 'Video1')" >Ver Video Café</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 mb-2">
+                        <div class="card">
+                            <img src="dist/imagenes/cafecitrico.jpg">
+                            <div class="card-body">
+                                <h5 class="card-title text-center">
+                                    Café citrico
+                                </h5>
+                                <div class="card-text   ">
+                                    Café gourmet peruano envasado en bolsa trilaminada con válvula de transferencia de gases y precinto de seguridad.  
+                                    Termo - Sellada.PERFIL DE TOSTADO: Balance. Aroma y Fragancia equilibrado. Un balance perfecto entre acidez 
+                                    y cuerpo, notas citricas y un agradable post gusto <span class="badge bg-warning text-dark">desde s/.28.00</span>
+                                </div>
+                                <div class="text-center">
+                                    <button class="btn btn-lg btn-secondary" data-bs-toggle="modal" data-bs-target="#exampleModal"onclick="Asignar_Url_Iframe('Iframevideo1', 'Video2')">Video Café Perú</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 mb-2">
+                        <div class="card">
+                            <img src="dist/imagenes/cafefrutal.jpg">
+                            <div class="card-body">
+                                <h5 class="card-title text-center">
+                                    Café frutal
+                                </h5>
+                                <div class="card-text  ">
+                                    Café gourmet peruano envasado en bolsa trilaminada con válvula de transferencia de gases y precinto de seguridad.
+                                    Termo - Sellada. PERFIL DE TOSTADO: Expressivo. Aroma frutal, con un punto de acidez moderado, cuerpo sutil y 
+                                    post gusto afrutado. <span class="badge bg-danger"> desde s/.28.00<span>
+                                </div>
+                                <div class="text-center">
+                                    <button class="btn btn-lg btn-secondary">Ver más</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 mb-2">
+                        <div class="card">
+                            <img src="dist/imagenes/cafefrutossecos.jpg">
+                            <div class="card-body">
+                                <h5 class="card-title  text-center">
+                                    Café frutos secos
+                                </h5>
+                                <div class="card-text">
+                                    Café gourmet peruano envasado en bolsa trilaminada con válvula de transferencia de gases y precinto de seguridad. 
+                                    Termo - Sellada. PERFIL: Intenso/dark. Fragancia es buena y suave, el aroma es un poco ligero, con notas a frutos
+                                    secos. Buen cuerpo y post gusto. <span class="badge bg-primary"> desde s/.28.00</span>
+                                </div>
+                                <div class="text-center">
+                                    <button class="btn btn-lg btn-secondary">Ver más</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--Sección para nuestro Card-->
+            <section class="container-fluid mt-3">
+                <h3 class="h3-titutlo-white">Aprende a preparar bebidas calientes y frias a base de café y postres</h3>
+                <div class="row">
+                    <div class="col-12 col-sm-6 col-lg-2 mb-3">
+                        <div class="card">
+                            <img src="dist/imagenes/moka_glace.jpg">
+                            <div class="card-body">
+                                <div class="card-title">
+                                    Receta Moka glacé
+                                </div>
+                                <div class="card-text">
+                                    
+                                    <span class="badge bg-success">Hola</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-2 mb-3">
+                        <div class="card">
+                            <img src="dist/imagenes/capuchino y choco.jpg">
+                            <div class="card-body">
+                                <div class="card-title">
+                                    Receta Capuccino y chocolate
+                                </div>
+                                <div class="card-text">
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-2 mb-3">
+                        <div class="card">
+                            <img src="dist/imagenes/cafe_naraja.jpg">
+                            <div class="card-body">
+                                <div class="card-title">
+                                    Receta café con naranja
+                                </div>
+                                <div class="card-text">
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-2 mb-3">
+                        <div class="card">
+                            <img src="dist/imagenes/americano y croissant.jpg">
+                            <div class="card-body">
+                                <div class="card-title">
+                                    Café amaricano y croissant
+                                </div>
+                                <div class="card-text">
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-2 mb-3">
+                        <div class="card">
+                            <img src="dist/imagenes/expresso doble y alfajor.jpg">
+                            <div class="card-body">
+                                <div class="card-title">
+                                    Expresso doble y alfajor
+                                </div>
+                                <div class="card-text">
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-2 mb-3">
+                        <div class="card">
+                            <img src="dist/imagenes/chocolate y paneton.jpg">
+                            <div class="card-body">
+                                <div class="card-title">
+                                    Chocolate y panetón
+                                </div>
+                                <div class="card-text">
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+             </section>
+
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-sm-4">
+                        <h3 class="text-center text-white">Sobre Nosotros</h3>
+                        <p style="text-align: justify;">
+                            AROMAS Y SABOR A CAFÉ SAC. está enfocado en la producción y comercialización de la marca de café de alta calidad Black - Peruvian Coffee. Contamos con una red de productores certificados que producen cafés especiales, entre los 1200 a 1800 metros sobre el nivel del mar, en la selva alta oriental del Perú además de contar con el servicio de laboratorios de catación en zonas de origen y uno central en la ciudad de Lima para la prueba final de calidad para diversas variedades de café para consumo nacional y exportación.
+                        </p>
+                        <video controls width="600" height="400">
+                             <source src="dist/imagenes/cafe.mp4" type="video/mp4">                                
+                        </video>
+
+                         
+                        <!-- Button trigger modal -->
+                        
+                    </div>
+
+                   
+                </div> 
+            </div
+            <!-- DERECHOS RESERVADOS -->
+             
+		<div id="copyright" class="col-md-9 copyright">
+            <p style="text-align: justify;"></p>
+			<strong>Copyright© 2025 Rosmery Espinoza Quito </strong> - Todos los derechos reservados			<span class="d-none d-sm-inline-block">|</span><br class="d-sm-none" />
+			<a id="linkTerminosCondiciones" href="https://black.pe/terminosycondiciones" class="underline">Términos y Condiciones </a>
+		  <a id="linkPoliticasPrivacidad" href="https://black.pe/terminosycondiciones/politicasprivacidad" class="underline"></a>
+		</div>
+        </footer>
+
+        <a href="https://wa.me/51996930888" class="btn-whatsapp" target="_blank" title="Escríbenos por WhatsApp">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" alt="WhatsApp" />
+        </a>
+
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">
+                        <label id="Idtitulo_modalVideo">Texto por defecto</label>
+                    </h5>
+                    <button type="button" onclick="Video_Stop('Iframevideo1')" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <iframe 
+                    width="560" 
+                    height="315" 
+                    id="Iframevideo1"
+                    src=""
+                     title="YouTube video player" 
+                     frameborder="0" 
+                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      referrerpolicy="strict-origin-when-cross-origin" 
+                      allowfullscreen></iframe>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" onclick="Video_Stop('Iframevideo2')"  class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Save changes</button>
+                </div>
+                </div>
+            </div>
+        </div>
+        <script src="dist/js/bootstrap.bundle.min.js"></script>
+        <script src="dist/js/mi-script.js"></script>
+
+
+    </body>
+</html>
